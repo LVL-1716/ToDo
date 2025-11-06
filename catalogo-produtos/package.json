@@ -1,0 +1,27 @@
+{
+  "name": "catalogo-produtos",
+  "version": "1.0.0",
+  "description": "Uma aplicação front-end em React para exibir um catálogo de produtos.",
+  "main": "src/main.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.3.9"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "catalogo",
+    "produtos"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT"
+}
